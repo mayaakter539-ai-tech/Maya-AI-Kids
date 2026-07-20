@@ -1,0 +1,6 @@
+{
+  "name": "Maya Kids AI",
+  "description": "An AI-powered, child-friendly educational platform celebrating Bangladeshi culture.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
